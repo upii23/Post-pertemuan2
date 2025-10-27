@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Post-Pertemuan2</string>
+    <string name="article_title">Manfaat Olahraga Renang bagi Kesehatan Tubuh dan Mental</string>
+    <string name="article_title1">Teknik Dasar Renang untuk Pemula: Dari Gaya Dada hingga Gaya Bebas</string>
+    <string name="article_title2">Peran Renang dalam Pembentukan Karakter dan Disiplin Atlet Muda</string>
+    <string name="article_text">
+        Renang bukan hanya olahraga yang menyegarkan, tetapi juga memberikan banyak manfaat bagi tubuh dan pikiran. Aktivitas ini melatih hampir seluruh otot tubuh, meningkatkan daya tahan jantung dan paru-paru, serta membantu menurunkan stres. Artikel ini akan membahas bagaimana renang dapat menjadi solusi efektif untuk menjaga kebugaran fisik dan kesehatan mental.
+    </string>
+    <string name="article_text1">
+        Bagi seseorang yang baru belajar renang, memahami teknik dasar merupakan langkah awal yang penting. Tulisan ini akan menjelaskan empat gaya utama dalam renang (dada, bebas, punggung, dan kupu-kupu), serta tips untuk menguasainya dengan benar dan aman.
+    </string>
+    <string name="article_text2">
+        Renang tidak hanya melatih fisik, tetapi juga membentuk karakter seperti disiplin, tanggung jawab, dan semangat pantang menyerah. Artikel ini akan membahas bagaimana latihan renang yang teratur dapat membangun nilai-nilai positif pada atlet muda, baik di dalam maupun di luar kolam renang.
+    </string>
+    <string name="text">
+        Suka
+    </string>
+    <string name="text1">
+        Bagikan
+    </string>
+    <string name="text2">
+        Selanjutnya
+    </string>
+</resources>
